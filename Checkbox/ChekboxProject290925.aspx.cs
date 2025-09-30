@@ -7,7 +7,6 @@ using System.Web.UI.WebControls;
 using System.Data.SqlClient;
 using System.Data;
 
-
 namespace Checkbox
 {
     public partial class ChekboxProject290925 : System.Web.UI.Page
@@ -22,6 +21,7 @@ namespace Checkbox
                 Gender();
                 Hobbies();
             }
+
         }
 
         public void clear()
@@ -70,6 +70,7 @@ namespace Checkbox
             Hob.DataSource = dt;
             Hob.DataBind();
         }
+
 
         protected void btn_Click(object sender, EventArgs e)
         {
