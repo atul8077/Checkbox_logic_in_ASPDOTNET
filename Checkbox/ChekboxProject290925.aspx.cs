@@ -8,7 +8,6 @@ using System.Data.SqlClient;
 using System.Data;
 
 
-
 namespace Checkbox
 {
     public partial class ChekboxProject290925 : System.Web.UI.Page
@@ -145,7 +144,6 @@ namespace Checkbox
                 btn.Text = "Update";
                 ViewState["ab"]=e.CommandArgument;
             }
-
         }
     }
 }
